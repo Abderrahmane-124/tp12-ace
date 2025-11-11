@@ -135,3 +135,14 @@ C'est la méthode la plus fiable si votre version de SoapUI ne supporte pas WSS 
     -   **Password Type**: `PasswordText`
 4.  Envoyez la requête. SoapUI ajoutera automatiquement l'en-tête de sécurité.
 
+# Captures d'ecran
+<img width="1895" height="1182" alt="Screenshot 2025-11-11 195722" src="https://github.com/user-attachments/assets/b18afd31-cb4e-40dc-8c14-cb2ee3503646" />
+Premier lancement de SoapUi
+
+<img width="1351" height="287" alt="Screenshot 2025-11-11 195902" src="https://github.com/user-attachments/assets/9be37fad-a732-4ca7-8866-0dae12491faa" />
+<img width="1373" height="340" alt="Screenshot 2025-11-11 195949" src="https://github.com/user-attachments/assets/2628da05-1736-47a7-b0ad-81016fd6bf8d" />
+Normal Service
+
+<img width="1358" height="431" alt="Screenshot 2025-11-11 210422" src="https://github.com/user-attachments/assets/3b626380-5538-4d40-9349-659747d67cbd" />
+<img width="1385" height="473" alt="Screenshot 2025-11-11 210450" src="https://github.com/user-attachments/assets/b2e70303-4aa5-471a-9038-baa48e1ed6c2" />
+Secure service
