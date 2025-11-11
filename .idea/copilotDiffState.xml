@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/com/example/cxf/model/Person.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/example/cxf/model/Person.java" />
+              <option name="originalContent" value="package com.example.cxf.model;&#10;&#10;import javax.xml.bind.annotation.XmlElement;&#10;import javax.xml.bind.annotation.XmlRootElement;&#10;&#10;@XmlRootElement(name = &quot;Person&quot;)&#10;public class Person {&#10;    private String id;&#10;    private String name;&#10;    private int age;&#10;&#10;    public Person() {} // requis par JAXB&#10;&#10;    public Person(String id, String name, int age) {&#10;        this.id = id; this.name = name; this.age = age;&#10;    }&#10;&#10;    @XmlElement public String getId() { return id; }&#10;    public void setId(String id) { this.id = id; }&#10;&#10;    @XmlElement public String getName() { return name; }&#10;    public void setName(String name) { this.name = name; }&#10;&#10;    @XmlElement public int getAge() { return age; }&#10;    public void setAge(int age) { this.age = age; }&#10;}&#10;" />
+              <option name="updatedContent" value="package com.example.cxf.model;&#10;&#10;import javax.xml.bind.annotation.XmlElement;&#10;import javax.xml.bind.annotation.XmlRootElement;&#10;&#10;@XmlRootElement(name = &quot;Person&quot;)&#10;public class Person {&#10;    private String id;&#10;    private String name;&#10;    private int age;&#10;&#10;    public Person() {} // requis par JAXB&#10;&#10;    public Person(String id, String name, int age) {&#10;        this.id = id; this.name = name; this.age = age;&#10;    }&#10;&#10;    @XmlElement public String getId() { return id; }&#10;    public void setId(String id) { this.id = id; }&#10;&#10;    @XmlElement public String getName() { return name; }&#10;    public void setName(String name) { this.name = name; }&#10;&#10;    @XmlElement public int getAge() { return age; }&#10;    public void setAge(int age) { this.age = age; }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
